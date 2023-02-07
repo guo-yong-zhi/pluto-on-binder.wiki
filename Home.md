@@ -1,0 +1,2 @@
+## memo
+关闭action并删除binder文件夹可以关闭pre-cache镜像，使用mybinder自己的build机制
